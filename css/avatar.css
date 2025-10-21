@@ -1,0 +1,22 @@
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: block;
+  margin: 20px auto;
+  object-fit: cover;
+  border: 3px solid #6D71DD;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.avatar:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 540px) {
+  .avatar {
+    width: 80px;
+    height: 80px;
+  }
+}
